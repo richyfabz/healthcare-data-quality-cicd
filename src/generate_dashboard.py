@@ -7,7 +7,7 @@ from pathlib import Path
 
 # Import the existing validation function and business rules.
 # This avoids duplicating validation logic.
-from validator import validate_appointments, REQUIRED_COLUMNS
+from src.validator import validate_appointments, REQUIRED_COLUMNS
 
 
 # --------------------------------------------------
