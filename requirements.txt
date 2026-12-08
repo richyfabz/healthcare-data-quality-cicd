@@ -1,0 +1,2 @@
+# Automated unit testing framework
+pytest==8.3.5
