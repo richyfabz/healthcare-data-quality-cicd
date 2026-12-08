@@ -53,13 +53,13 @@ jobs:
 
       # STEP 1: Retrieve the repository source code.
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
 
       # STEP 2: Configure the required Python version
       # and enable pip dependency caching.
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
@@ -112,7 +112,7 @@ jobs:
       # including when the automated tests fail.
       - name: Upload test report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: test-results-python-${{ matrix.python-version }}
           path: reports/test-results.xml
